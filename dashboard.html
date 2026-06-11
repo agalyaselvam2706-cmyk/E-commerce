@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    body { padding: 24px; }
+    .dashboard-page { max-width: 1100px; margin: 0 auto; }
+    .dashboard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+    .dashboard-card { background: #fff; border-radius: 18px; padding: 18px; box-shadow: 0 12px 28px rgba(15,23,42,0.12); }
+    .mini-pill { display: inline-block; background: #eef2ff; color: #4338ca; border-radius: 999px; padding: 6px 10px; font-size: 0.9rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="dashboard-page">
+    <h1>My Dashboard</h1>
+    <p>Manage your account and track your shopping progress.</p>
+    <section class="dashboard-grid">
+      <article class="dashboard-card">
+        <span class="mini-pill">Profile</span>
+        <h2 id="profileName">Welcome</h2>
+        <p id="profileEmail">Loading...</p>
+      </article>
+      <article class="dashboard-card">
+        <span class="mini-pill">Cart</span>
+        <h2 id="cartCount">0 items</h2>
+        <p>Quick access to your selected school essentials.</p>
+        <a class="cta-btn" href="js/ecommerce/cart.html">Open Cart</a>
+      </article>
+      <article class="dashboard-card">
+        <span class="mini-pill">Status</span>
+        <h2>Ready to shop</h2>
+        <p>Search, filter, and add products from the home page.</p>
+      </article>
+    </section>
+  </main>
+  <script>
+    const user = JSON.parse(localStorage.getItem('school-user') || '{}');
+    document.getElementById('profileName').textContent = user.name ? `Hello, ${user.name}` : 'Welcome Guest';
+    document.getElementById('profileEmail').textContent = user.email || 'Sign in to save your profile';
+    const cart = JSON.parse(localStorage.getItem('school-cart') || '[]');
+    const count = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
+    document.getElementById('cartCount').textContent = `${count} item${count === 1 ? '' : 's'}`;
+  </script>
+</body>
+</html>

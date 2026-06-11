@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <style>
+    body { padding: 24px; }
+    .cart-page { max-width: 960px; margin: 0 auto; }
+    .cart-card { background: #fff; border-radius: 18px; padding: 18px; box-shadow: 0 12px 28px rgba(15,23,42,0.12); }
+    .cart-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #e5e7eb; padding: 12px 0; }
+    .cart-item img { width: 72px; height: 72px; object-fit: cover; border-radius: 12px; }
+    .remove-btn { border: none; border-radius: 10px; background: #fee2e2; color: #b91c1c; padding: 8px 10px; cursor: pointer; }
+    .summary { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="cart-page">
+    <section class="cart-card">
+      <h1>Your Cart</h1>
+      <ul id="cartList" class="cart-list"></ul>
+      <div class="summary">Total <strong id="totalPrice">₹0</strong></div>
+      <p><a href="../../index.html">Back to shop</a></p>
+    </section>
+  </main>
+  <script src="cart.js"></script>
+</body>
+</html>

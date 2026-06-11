@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Supplies Store</title>
+<link rel="icon" href="css/placeholder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">Back to school essentials</p>
+            <h1>School Supplies Store</h1>
+            <p class="tagline">Discover notebooks, pens, bags, and everything you need to start the school year in style.</p>
+            <div class="hero-actions">
+                <a href="login.html" class="cta-btn">Login</a>
+                <a href="register.html" class="cta-btn secondary">Register</a>
+                <a href="js/ecommerce/cart.html" class="cta-btn">View Cart</a>
+                <a href="dashboard.html" class="cta-btn secondary">My Dashboard</a>
+                <a href="#products" class="cta-btn">Browse Products</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro-panel">
+            <div>
+                <h2>Fresh picks for every student</h2>
+                <p>Shop colorful, practical, and affordable school essentials curated for learning, organization, and creative success.</p>
+            </div>
+            <div class="pill-group">
+                <span>Free delivery</span>
+                <span>Top rated</span>
+                <span>Back-to-school deals</span>
+            </div>
+        </section>
+
+        <section class="toolbar-card">
+            <div>
+                <h3>Find what you need</h3>
+                <p>Search products instantly and browse the collection faster.</p>
+            </div>
+            <div class="toolbar-controls">
+                <input id="searchInput" type="search" placeholder="Search notebooks, pens, bags..." />
+                <button id="clearSearch" type="button">Clear</button>
+            </div>
+        </section>
+
+        <section class="feature-grid">
+            <article class="feature-card">
+                <h3>Curated collection</h3>
+                <p>Handpicked essentials for classrooms, desks, and everyday learning.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Trusted quality</h3>
+                <p>Reliable materials, modern styles, and products students genuinely enjoy using.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Fast checkout</h3>
+                <p>Simple shopping experience designed to feel premium from start to finish.</p>
+            </article>
+        </section>
+
+        <section id="products" class="products"></section>
+    </main>
+
+    <script type="module" src="js/products.js"></script>
+
+
+</body>
+</html>
